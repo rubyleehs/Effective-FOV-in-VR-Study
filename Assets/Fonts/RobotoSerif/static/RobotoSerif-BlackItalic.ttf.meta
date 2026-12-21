@@ -1,0 +1,28 @@
+fileFormatVersion: 2
+guid: 14072d1a82fb1984f9279eae05f64e24
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Roboto Serif
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 119c4718702d5f54ba83b22c0cc39787, type: 3}
+  - {fileID: 12800000, guid: 709f2d3b2789aaf40a92d02479438c5f, type: 3}
+  - {fileID: 12800000, guid: 71279d4229c5f1245a539e29df52dd0e, type: 3}
+  - {fileID: 12800000, guid: 134f37dee3a4d7b4382b82f2da14330b, type: 3}
+  - {fileID: 12800000, guid: 90d11601fc00b7c46abf9051f4fc0965, type: 3}
+  - {fileID: 12800000, guid: c22883d7e536cc640b1e8344995816cb, type: 3}
+  - {fileID: 12800000, guid: e1f7d45a60573e145ae9632ce8ae8bf5, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
